@@ -1,17 +1,48 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 # Meals-Listing-Interface
+
+A modern, responsive React application built with Vite and Tailwind CSS that displays a list of meals fetched from a public API. It features a clean user interface, error handling, loading states, and search filtering capabilities.
+
+## Live Demo
+Check out the live application here: [Meals Listing Interface](https://meals-listing-interface-gold.vercel.app/)
+
+## Features
+- **Fetch and Display Meals**: Integrates with a public API (`https://api.freeapi.app/api/v1/public/meals`) to retrieve meal data.
+- **Search Functionality**: Allows users to filter meals by name in real-time.
+- **Responsive Design**: Built with Tailwind CSS, ensuring the layout adapts seamlessly to mobile, tablet, and desktop screens.
+- **State Management**: Handles loading spinners and error messages gracefully during data fetching.
+- **Empty States**: Displays a custom message when no meals match the search criteria.
+
+## Tech Stack
+- **Frontend**: React 19, Vite
+- **Styling**: Tailwind CSS 4
+
+## Getting Started
+
+### Prerequisites
+Make sure you have Node.js installed on your local machine.
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/babitakry/Meals-Listing-Interface.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd Meals-Listing-Interface
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Folder Structure
+- `src/components/`: Contains modular React components (`MealCard`, `SearchBar`, `LoadingSpinner`, `ErrorMessage`, `EmptyState`).
+- `src/App.jsx`: Main application component that manages state and API integration.
