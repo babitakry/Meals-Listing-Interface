@@ -50,10 +50,10 @@ function App() {
   );
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <header className="bg-pink-500 shadow-md">
+    <div className="min-h-screen bg-gradient-to-br from-pink-50 via-white to-purple-50">
+      <header className="bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 shadow-lg sticky top-0 z-50">
         <div className="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
-          <h1 className="text-3xl font-bold text-white text-center tracking-wide">
+          <h1 className="text-4xl font-extrabold text-white text-center tracking-tight drop-shadow-md">
             Meal Listing Interface
           </h1>
         </div>
